@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Test.css">
+    <script src="index.js" defer></script>
+    <title>Smart-Telecom - Contact</title>
+</head>
+<body>
+    <header id="mainHeader">
+        <a class="brand" href="index.html" aria-label="Accueil Smart-Telecom">
+            <span class="brandLogo"><img src="images/logo-lentete-Copilot_20260705_172843.png" alt="Logo Smart-Telecom"></span>
+            <span>
+                <strong>Smart-Telecom</strong>
+                <small>Telephones et accessoires</small>
+            </span>
+        </a>
+
+        <nav id="mainNav" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="headerActions">
+            <button id="themeBtn" type="button">Mode sombre</button>
+            <button id="cartBtn" type="button">Panier <span id="cartCount">0</span></button>
+            <button id="menuBtn" type="button" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div id="menuOverlay"></div>
+
+    <main>
+        <section class="pageHero">
+            <p class="eyebrow">Contact</p>
+            <h1>Contactez Smart-Telecom.</h1>
+            <p>Envoyez une question, une demande de prix ou une commande speciale.</p>
+        </section>
+
+        <section class="contact">
+            <div class="contactInfo">
+                <h2>Informations</h2>
+                <div class="infoList">
+                    <p><strong>Telephone :</strong> +221 77 000 00 00</p>
+                    <p><strong>Email :</strong> contact@smart-telecom.com</p>
+                    <p><strong>Adresse :</strong> Dakar, Senegal</p>
+                    <p><strong>Horaires :</strong> Lundi - Samedi, 9h a 19h</p>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contactForm">
+                <input type="text" name="name" placeholder="Votre nom" aria-label="Votre nom" required>
+                <input type="tel" name="phone" placeholder="Votre telephone" aria-label="Votre telephone" required>
+                <input type="text" name="subject" placeholder="Sujet" aria-label="Sujet">
+                <textarea name="message" placeholder="Votre message" aria-label="Votre message" required></textarea>
+                <button type="submit">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <aside id="cartDrawer" aria-label="Panier">
+        <div class="cartHeader">
+            <h2>Votre panier</h2>
+            <button id="closeCartBtn" type="button" aria-label="Fermer le panier">x</button>
+        </div>
+        <div id="cartItems" class="cartItems"></div>
+        <div class="cartFooter">
+            <div class="cartTotal">
+                <span>Total</span>
+                <strong id="cartTotal">0 FCFA</strong>
+            </div>
+            <button id="checkoutBtn" type="button">Valider la commande</button>
+        </div>
+    </aside>
+
+    <footer id="mainFooter">
+        <div>
+            <strong>Smart-Telecom</strong>
+            <p>Vente de telephones, accessoires, reparations et services mobiles.</p>
+        </div>
+        <div class="footerLinks">
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p class="copyright">(c) 2026 Smart-Telecom. Tous droits reserves.</p>
+    </footer>
+</body>
+</html>
